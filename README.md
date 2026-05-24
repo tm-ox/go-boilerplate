@@ -15,6 +15,13 @@ packages/
   emails/           React Email templates (@boilerplate/emails)
 ```
 
+| Package | README |
+|---|---|
+| Backend | [apps/backend/README.md](apps/backend/README.md) |
+| Zod schemas | [packages/zod/README.md](packages/zod/README.md) |
+| OpenAPI | [packages/openapi/README.md](packages/openapi/README.md) |
+| Emails | [packages/emails/README.md](packages/emails/README.md) |
+
 ## Requirements
 
 - Go 1.26+
@@ -27,7 +34,7 @@ packages/
 bun install
 ```
 
-See `apps/backend/README.md` for backend-specific setup (PostgreSQL, Valkey, migrations).
+See [apps/backend/README.md](apps/backend/README.md) for backend-specific setup (PostgreSQL, Valkey, migrations).
 
 ## Dev
 
